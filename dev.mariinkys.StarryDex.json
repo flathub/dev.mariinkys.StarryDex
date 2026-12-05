@@ -41,8 +41,8 @@
         {
           "type": "git",
           "url": "https://github.com/mariinkys/starrydex.git",
-          "tag": "0.4.0",
-          "commit": "b3f86ebb757ec4348c74c1544ae275f5f406e5e7"
+          "tag": "0.4.1",
+          "commit": "44eaae4f0e901bdec1717369c9aefffb8d5d6e00"
         },
         "cargo-sources.json"
       ]
